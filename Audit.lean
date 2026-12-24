@@ -1,4 +1,4 @@
-import Erdos530.Main
+import Erdos530
 #check @Erdos530.erdos_530
 #print axioms Erdos530.erdos_530
 #print axioms Erdos530.ell_isGreatest
@@ -6,3 +6,5 @@ import Erdos530.Main
 #print Erdos530.IsSidon
 #print Erdos530.Guaranteed
 #print Erdos530.ell
+#print axioms Erdos530.FormalConjectures.parts_i
+#print axioms Erdos530.FormalConjectures.parts_ii_false
